@@ -1,0 +1,16 @@
+/* Arquivo principal de estilização */
+
+/* Importação do Sistema de Design (Design System) */
+@import url('design-system.css');
+
+/* Importação dos Estilos Base e Reset */
+@import url('base.css');
+
+/* Importação dos Módulos de Layout */
+@import url('layout.css');
+
+/* Importação dos Componentes de Interface */
+@import url('components.css');
+
+/* Importação dos Estilos Específicos das Páginas */
+@import url('pages.css');
